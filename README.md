@@ -1,2 +1,2 @@
 # Crypto-Coin
-Infolabz internship project
+Infolabz internship training project
